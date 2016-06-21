@@ -87,7 +87,7 @@ tar xvzf 1.0.0.2-mirego.tar.gz
 mv j2objc-1.0.0.2-mirego j2objc
 cd j2objc
 sudo xcode-select -s /Applications/Xcode-7.2.app/Contents/Developer
-./scripts/build_distribution.sh 1.0.0.2 ~/Downloads/protobuf-2.6.1
+./scripts/build_distribution.sh 1.0.0.2-mirego ~/Downloads/protobuf-2.6.1
 sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
 ```
 
